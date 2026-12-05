@@ -33,10 +33,6 @@
         if (val && typeof val === 'string' && val.trim().length > 5) return val.trim();
       }
     } catch (e) {}
-    try {
-      const val = localStorage.getItem('kb_saved_basessid') || '';
-      if (val && val.trim().length > 5) return val.trim();
-    } catch (e) {}
     return '';
   }
 
@@ -44,7 +40,6 @@
     if (!val || typeof val !== 'string' || val.trim().length < 5) return;
     const clean = val.trim();
     try { if (typeof GM_setValue !== 'undefined') GM_setValue('saved_basessid', clean); } catch (e) {}
-    try { localStorage.setItem('kb_saved_basessid', clean); } catch (e) {}
   }
 
   function queryGmCookie(details) {
@@ -140,6 +135,15 @@
         lastCopiedTime = now;
         try { if (typeof GM_setClipboard !== 'undefined') GM_setClipboard(tokenPayload, 'text'); } catch (e) {}
         try { if (navigator.clipboard) await navigator.clipboard.writeText(tokenPayload); } catch (e) {}
+        // Tự xóa clipboard sau 20s nếu app chưa dọn để tránh rò rỉ basessid kéo dài
+        setTimeout(async () => {
+          try {
+            if (navigator.clipboard && navigator.clipboard.readText) {
+              const cur = await navigator.clipboard.readText();
+              if (cur === tokenPayload) await navigator.clipboard.writeText('');
+            }
+          } catch (e) {}
+        }, 20000);
         updateBadgeUI(true, '🟢 Keobase: Đã sao chép basessid vào Clipboard (Chỉ cần mở App là tự nhận)');
         if (manual) {
           showToast('⚡ Đã copy basessid vào Clipboard! Hãy mở App Keobase.', '#22c55e');
