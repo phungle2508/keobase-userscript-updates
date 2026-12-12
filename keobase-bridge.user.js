@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Keobase Bridge - Cầu nối Token Base.vn & Desktop App
 // @namespace    https://workflow.base.vn/
-// @version      0.8.0
+// @version      0.8.1
 // @description  Tự động trích xuất và đồng bộ mã phiên (basessid) từ Chrome vào Clipboard (100% không mở localhost/port mạng, an toàn tuyệt đối)
 // @author       phungvip
 // @match        https://workflow.base.vn/*
