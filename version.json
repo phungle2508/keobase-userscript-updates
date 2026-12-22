@@ -1,30 +1,58 @@
 {
-  "version": "v0.9.6",
-  "release_date": "2026-12-21 11:14:55",
-  "notes": "Bản phát hành v0.9.6",
+  "version": "v0.9.7",
+  "release_date": "2026-12-22 07:59:17",
+  "notes": "Keiten giảm dung lượng model, tự nhận tầng khi quét thủ công, kiểm tra đường bao lõm và gợi ý đoạn tường cần đối chiếu. Khi thiếu bản cột hoặc tường, hãy kiểm tra lại trang nguồn.",
   "pyapp": {
-    "version": "v0.9.6",
+    "version": "v0.9.7",
     "type": "velopack",
-    "setup_url": "https://github.com/phungle2508/keobase-userscript-updates/releases/download/v0.9.6/KeobaseTools_Setup_v0.9.6.exe",
-    "setup_filename": "KeobaseTools_Setup_v0.9.6.exe",
-    "notes": "Bản phát hành v0.9.6"
+    "setup_url": "https://github.com/phungle2508/keobase-userscript-updates/releases/download/v0.9.7/KeobaseTools_Setup_v0.9.7.exe",
+    "setup_filename": "KeobaseTools_Setup_v0.9.7.exe",
+    "notes": "Keiten giảm dung lượng model, tự nhận tầng khi quét thủ công, kiểm tra đường bao lõm và gợi ý đoạn tường cần đối chiếu. Khi thiếu bản cột hoặc tường, hãy kiểm tra lại trang nguồn."
   },
   "script": {
-    "version": "0.9.6",
+    "version": "0.9.7",
     "github_url": "https://github.com/phungle2508/keobase-userscript-updates/blob/main/keobase-bridge.user.js",
     "install_url": "https://raw.githubusercontent.com/phungle2508/keobase-userscript-updates/main/keobase-bridge.user.js",
     "raw_url": "https://raw.githubusercontent.com/phungle2508/keobase-userscript-updates/main/keobase-bridge.user.js",
-    "notes": "Bản phát hành v0.9.6"
+    "notes": "Keiten giảm dung lượng model, tự nhận tầng khi quét thủ công, kiểm tra đường bao lõm và gợi ý đoạn tường cần đối chiếu. Khi thiếu bản cột hoặc tường, hãy kiểm tra lại trang nguồn."
   },
   "module": {
-    "version": "v0.9.6",
-    "notes": "DLL CAD đi kèm trong gói cài đặt (tự giải nén khi chạy ứng dụng). Bản phát hành v0.9.6"
+    "version": "v0.9.7",
+    "notes": "DLL CAD đi kèm trong gói cài đặt (tự giải nén khi chạy ứng dụng). Keiten giảm dung lượng model, tự nhận tầng khi quét thủ công, kiểm tra đường bao lõm và gợi ý đoạn tường cần đối chiếu. Khi thiếu bản cột hoặc tường, hãy kiểm tra lại trang nguồn."
   },
   "gaihi": {
-    "version": "v0.9.6",
-    "notes": "Gaihi OCR Pipeline & GUI (v0.9.6)"
+    "version": "v0.9.7",
+    "notes": "Gaihi OCR Pipeline & GUI (v0.9.7)"
   },
   "history": [
+    {
+      "version": "v0.9.7",
+      "release_date": "2026-12-22 07:59:17",
+      "summary": "Keiten giảm dung lượng model, tự nhận tầng khi quét thủ công, kiểm tra đường bao lõm và gợi ý đoạn tường cần đối chiếu. Khi thiếu bản cột hoặc tường, hãy kiểm tra lại trang nguồn.",
+      "notes": "Keiten giảm dung lượng model, tự nhận tầng khi quét thủ công, kiểm tra đường bao lõm và gợi ý đoạn tường cần đối chiếu. Khi thiếu bản cột hoặc tường, hãy kiểm tra lại trang nguồn.",
+      "pyapp": {
+        "version": "v0.9.7",
+        "type": "velopack",
+        "setup_url": "https://github.com/phungle2508/keobase-userscript-updates/releases/download/v0.9.7/KeobaseTools_Setup_v0.9.7.exe",
+        "setup_filename": "KeobaseTools_Setup_v0.9.7.exe",
+        "notes": "Keiten giảm dung lượng model, tự nhận tầng khi quét thủ công, kiểm tra đường bao lõm và gợi ý đoạn tường cần đối chiếu. Khi thiếu bản cột hoặc tường, hãy kiểm tra lại trang nguồn."
+      },
+      "script": {
+        "version": "0.9.7",
+        "github_url": "https://github.com/phungle2508/keobase-userscript-updates/blob/main/keobase-bridge.user.js",
+        "install_url": "https://raw.githubusercontent.com/phungle2508/keobase-userscript-updates/main/keobase-bridge.user.js",
+        "raw_url": "https://raw.githubusercontent.com/phungle2508/keobase-userscript-updates/main/keobase-bridge.user.js",
+        "notes": "Keiten giảm dung lượng model, tự nhận tầng khi quét thủ công, kiểm tra đường bao lõm và gợi ý đoạn tường cần đối chiếu. Khi thiếu bản cột hoặc tường, hãy kiểm tra lại trang nguồn."
+      },
+      "module": {
+        "version": "v0.9.7",
+        "notes": "DLL CAD đi kèm trong gói cài đặt (tự giải nén khi chạy ứng dụng). Keiten giảm dung lượng model, tự nhận tầng khi quét thủ công, kiểm tra đường bao lõm và gợi ý đoạn tường cần đối chiếu. Khi thiếu bản cột hoặc tường, hãy kiểm tra lại trang nguồn."
+      },
+      "gaihi": {
+        "version": "v0.9.7",
+        "notes": "Gaihi OCR Pipeline & GUI (v0.9.7)"
+      }
+    },
     {
       "version": "v0.9.6",
       "release_date": "2026-12-21 11:14:55",
@@ -135,34 +163,6 @@
       "gaihi": {
         "version": "v0.9.3",
         "notes": "Gaihi OCR Pipeline & GUI (v0.9.3)"
-      }
-    },
-    {
-      "version": "v0.9.2",
-      "release_date": "2026-12-18 09:49:30",
-      "summary": "Bản phát hành v0.9.2",
-      "notes": "Bản phát hành v0.9.2",
-      "pyapp": {
-        "version": "v0.9.2",
-        "type": "velopack",
-        "setup_url": "https://github.com/phungle2508/keobase-userscript-updates/releases/download/v0.9.2/KeobaseTools_Setup_v0.9.2.exe",
-        "setup_filename": "KeobaseTools_Setup_v0.9.2.exe",
-        "notes": "Bản phát hành v0.9.2"
-      },
-      "script": {
-        "version": "0.9.2",
-        "github_url": "https://github.com/phungle2508/keobase-userscript-updates/blob/main/keobase-bridge.user.js",
-        "install_url": "https://raw.githubusercontent.com/phungle2508/keobase-userscript-updates/main/keobase-bridge.user.js",
-        "raw_url": "https://raw.githubusercontent.com/phungle2508/keobase-userscript-updates/main/keobase-bridge.user.js",
-        "notes": "Bản phát hành v0.9.2"
-      },
-      "module": {
-        "version": "v0.9.2",
-        "notes": "DLL CAD đi kèm trong gói cài đặt (tự giải nén khi chạy ứng dụng). Bản phát hành v0.9.2"
-      },
-      "gaihi": {
-        "version": "v0.9.2",
-        "notes": "Gaihi OCR Pipeline & GUI (v0.9.2)"
       }
     }
   ]
