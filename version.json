@@ -1,6 +1,6 @@
 {
   "version": "v0.9.12",
-  "release_date": "2026-12-24 09:14:53",
+  "release_date": "2026-12-24 09:30:21",
   "notes": "Bản phát hành v0.9.12",
   "pyapp": {
     "version": "v0.9.12",
@@ -27,7 +27,7 @@
   "history": [
     {
       "version": "v0.9.12",
-      "release_date": "2026-12-24 09:14:53",
+      "release_date": "2026-12-24 09:30:21",
       "summary": "Bản phát hành v0.9.12",
       "notes": "Bản phát hành v0.9.12",
       "pyapp": {
