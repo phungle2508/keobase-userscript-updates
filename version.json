@@ -1,30 +1,58 @@
 {
-  "version": "v0.9.11",
-  "release_date": "2026-12-24 02:00:39",
-  "notes": "Bản phát hành v0.9.11",
+  "version": "v0.9.12",
+  "release_date": "2026-12-24 09:14:53",
+  "notes": "Bản phát hành v0.9.12",
   "pyapp": {
-    "version": "v0.9.11",
+    "version": "v0.9.12",
     "type": "velopack",
-    "setup_url": "https://github.com/phungle2508/keobase-userscript-updates/releases/download/v0.9.11/KeobaseTools_Setup_v0.9.11.exe",
-    "setup_filename": "KeobaseTools_Setup_v0.9.11.exe",
-    "notes": "Bản phát hành v0.9.11"
+    "setup_url": "https://github.com/phungle2508/keobase-userscript-updates/releases/download/v0.9.12/KeobaseTools_Setup_v0.9.12.exe",
+    "setup_filename": "KeobaseTools_Setup_v0.9.12.exe",
+    "notes": "Bản phát hành v0.9.12"
   },
   "script": {
-    "version": "0.9.11",
+    "version": "0.9.12",
     "github_url": "https://github.com/phungle2508/keobase-userscript-updates/blob/main/keobase-bridge.user.js",
     "install_url": "https://raw.githubusercontent.com/phungle2508/keobase-userscript-updates/main/keobase-bridge.user.js",
     "raw_url": "https://raw.githubusercontent.com/phungle2508/keobase-userscript-updates/main/keobase-bridge.user.js",
-    "notes": "Bản phát hành v0.9.11"
+    "notes": "Bản phát hành v0.9.12"
   },
   "module": {
-    "version": "v0.9.11",
-    "notes": "DLL CAD đi kèm trong gói cài đặt (tự giải nén khi chạy ứng dụng). Bản phát hành v0.9.11"
+    "version": "v0.9.12",
+    "notes": "DLL CAD đi kèm trong gói cài đặt (tự giải nén khi chạy ứng dụng). Bản phát hành v0.9.12"
   },
   "gaihi": {
-    "version": "v0.9.11",
-    "notes": "Gaihi OCR Pipeline & GUI (v0.9.11)"
+    "version": "v0.9.12",
+    "notes": "Gaihi OCR Pipeline & GUI (v0.9.12)"
   },
   "history": [
+    {
+      "version": "v0.9.12",
+      "release_date": "2026-12-24 09:14:53",
+      "summary": "Bản phát hành v0.9.12",
+      "notes": "Bản phát hành v0.9.12",
+      "pyapp": {
+        "version": "v0.9.12",
+        "type": "velopack",
+        "setup_url": "https://github.com/phungle2508/keobase-userscript-updates/releases/download/v0.9.12/KeobaseTools_Setup_v0.9.12.exe",
+        "setup_filename": "KeobaseTools_Setup_v0.9.12.exe",
+        "notes": "Bản phát hành v0.9.12"
+      },
+      "script": {
+        "version": "0.9.12",
+        "github_url": "https://github.com/phungle2508/keobase-userscript-updates/blob/main/keobase-bridge.user.js",
+        "install_url": "https://raw.githubusercontent.com/phungle2508/keobase-userscript-updates/main/keobase-bridge.user.js",
+        "raw_url": "https://raw.githubusercontent.com/phungle2508/keobase-userscript-updates/main/keobase-bridge.user.js",
+        "notes": "Bản phát hành v0.9.12"
+      },
+      "module": {
+        "version": "v0.9.12",
+        "notes": "DLL CAD đi kèm trong gói cài đặt (tự giải nén khi chạy ứng dụng). Bản phát hành v0.9.12"
+      },
+      "gaihi": {
+        "version": "v0.9.12",
+        "notes": "Gaihi OCR Pipeline & GUI (v0.9.12)"
+      }
+    },
     {
       "version": "v0.9.11",
       "release_date": "2026-12-24 02:00:39",
@@ -135,34 +163,6 @@
       "gaihi": {
         "version": "v0.9.8",
         "notes": "Gaihi OCR Pipeline & GUI (v0.9.8)"
-      }
-    },
-    {
-      "version": "v0.9.7",
-      "release_date": "2026-12-22 08:42:11",
-      "summary": "Cập nhật lại v0.9.7 với bộ cài gọn hơn. Keiten tự nhận tầng khi quét thủ công, kiểm tra đường bao và gợi ý tường. Bấm Style để cài font tiếng Nhật qua Windows nếu thiếu. Các font HG của 1F cần có sẵn trên máy. Máy đang chạy v0.9.7 cũ cần tải lại bộ cài để nhận thay đổi.",
-      "notes": "Cập nhật lại v0.9.7 với bộ cài gọn hơn. Keiten tự nhận tầng khi quét thủ công, kiểm tra đường bao và gợi ý tường. Bấm Style để cài font tiếng Nhật qua Windows nếu thiếu. Các font HG của 1F cần có sẵn trên máy. Máy đang chạy v0.9.7 cũ cần tải lại bộ cài để nhận thay đổi.",
-      "pyapp": {
-        "version": "v0.9.7",
-        "type": "velopack",
-        "setup_url": "https://github.com/phungle2508/keobase-userscript-updates/releases/download/v0.9.7/KeobaseTools_Setup_v0.9.7.exe",
-        "setup_filename": "KeobaseTools_Setup_v0.9.7.exe",
-        "notes": "Cập nhật lại v0.9.7 với bộ cài gọn hơn. Keiten tự nhận tầng khi quét thủ công, kiểm tra đường bao và gợi ý tường. Bấm Style để cài font tiếng Nhật qua Windows nếu thiếu. Các font HG của 1F cần có sẵn trên máy. Máy đang chạy v0.9.7 cũ cần tải lại bộ cài để nhận thay đổi."
-      },
-      "script": {
-        "version": "0.9.7",
-        "github_url": "https://github.com/phungle2508/keobase-userscript-updates/blob/main/keobase-bridge.user.js",
-        "install_url": "https://raw.githubusercontent.com/phungle2508/keobase-userscript-updates/main/keobase-bridge.user.js",
-        "raw_url": "https://raw.githubusercontent.com/phungle2508/keobase-userscript-updates/main/keobase-bridge.user.js",
-        "notes": "Cập nhật lại v0.9.7 với bộ cài gọn hơn. Keiten tự nhận tầng khi quét thủ công, kiểm tra đường bao và gợi ý tường. Bấm Style để cài font tiếng Nhật qua Windows nếu thiếu. Các font HG của 1F cần có sẵn trên máy. Máy đang chạy v0.9.7 cũ cần tải lại bộ cài để nhận thay đổi."
-      },
-      "module": {
-        "version": "v0.9.7",
-        "notes": "DLL CAD đi kèm trong gói cài đặt (tự giải nén khi chạy ứng dụng). Cập nhật lại v0.9.7 với bộ cài gọn hơn. Keiten tự nhận tầng khi quét thủ công, kiểm tra đường bao và gợi ý tường. Bấm Style để cài font tiếng Nhật qua Windows nếu thiếu. Các font HG của 1F cần có sẵn trên máy. Máy đang chạy v0.9.7 cũ cần tải lại bộ cài để nhận thay đổi."
-      },
-      "gaihi": {
-        "version": "v0.9.7",
-        "notes": "Gaihi OCR Pipeline & GUI (v0.9.7)"
       }
     }
   ]
