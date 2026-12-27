@@ -1,30 +1,58 @@
 {
-  "version": "v0.9.14",
-  "release_date": "2026-12-27 14:15:30",
-  "notes": "Bản phát hành v0.9.14",
+  "version": "v0.9.15",
+  "release_date": "2026-12-27 15:07:05",
+  "notes": "Bản phát hành v0.9.15",
   "pyapp": {
-    "version": "v0.9.14",
+    "version": "v0.9.15",
     "type": "velopack",
-    "setup_url": "https://github.com/phungle2508/keobase-userscript-updates/releases/download/v0.9.14/KeobaseTools_Setup_v0.9.14.exe",
-    "setup_filename": "KeobaseTools_Setup_v0.9.14.exe",
-    "notes": "Bản phát hành v0.9.14"
+    "setup_url": "https://github.com/phungle2508/keobase-userscript-updates/releases/download/v0.9.15/KeobaseTools_Setup_v0.9.15.exe",
+    "setup_filename": "KeobaseTools_Setup_v0.9.15.exe",
+    "notes": "Bản phát hành v0.9.15"
   },
   "script": {
-    "version": "0.9.14",
+    "version": "0.9.15",
     "github_url": "https://github.com/phungle2508/keobase-userscript-updates/blob/main/keobase-bridge.user.js",
     "install_url": "https://raw.githubusercontent.com/phungle2508/keobase-userscript-updates/main/keobase-bridge.user.js",
     "raw_url": "https://raw.githubusercontent.com/phungle2508/keobase-userscript-updates/main/keobase-bridge.user.js",
-    "notes": "Bản phát hành v0.9.14"
+    "notes": "Bản phát hành v0.9.15"
   },
   "module": {
-    "version": "v0.9.14",
-    "notes": "DLL CAD đi kèm trong gói cài đặt (tự giải nén khi chạy ứng dụng). Bản phát hành v0.9.14"
+    "version": "v0.9.15",
+    "notes": "DLL CAD đi kèm trong gói cài đặt (tự giải nén khi chạy ứng dụng). Bản phát hành v0.9.15"
   },
   "gaihi": {
-    "version": "v0.9.14",
-    "notes": "Gaihi OCR Pipeline & GUI (v0.9.14)"
+    "version": "v0.9.15",
+    "notes": "Gaihi OCR Pipeline & GUI (v0.9.15)"
   },
   "history": [
+    {
+      "version": "v0.9.15",
+      "release_date": "2026-12-27 15:07:05",
+      "summary": "Bản phát hành v0.9.15",
+      "notes": "Bản phát hành v0.9.15",
+      "pyapp": {
+        "version": "v0.9.15",
+        "type": "velopack",
+        "setup_url": "https://github.com/phungle2508/keobase-userscript-updates/releases/download/v0.9.15/KeobaseTools_Setup_v0.9.15.exe",
+        "setup_filename": "KeobaseTools_Setup_v0.9.15.exe",
+        "notes": "Bản phát hành v0.9.15"
+      },
+      "script": {
+        "version": "0.9.15",
+        "github_url": "https://github.com/phungle2508/keobase-userscript-updates/blob/main/keobase-bridge.user.js",
+        "install_url": "https://raw.githubusercontent.com/phungle2508/keobase-userscript-updates/main/keobase-bridge.user.js",
+        "raw_url": "https://raw.githubusercontent.com/phungle2508/keobase-userscript-updates/main/keobase-bridge.user.js",
+        "notes": "Bản phát hành v0.9.15"
+      },
+      "module": {
+        "version": "v0.9.15",
+        "notes": "DLL CAD đi kèm trong gói cài đặt (tự giải nén khi chạy ứng dụng). Bản phát hành v0.9.15"
+      },
+      "gaihi": {
+        "version": "v0.9.15",
+        "notes": "Gaihi OCR Pipeline & GUI (v0.9.15)"
+      }
+    },
     {
       "version": "v0.9.14",
       "release_date": "2026-12-27 14:15:30",
@@ -135,34 +163,6 @@
       "gaihi": {
         "version": "v0.9.11",
         "notes": "Gaihi OCR Pipeline & GUI (v0.9.11)"
-      }
-    },
-    {
-      "version": "v0.9.10",
-      "release_date": "2026-12-23 11:03:17",
-      "summary": "Bản phát hành v0.9.10",
-      "notes": "Bản phát hành v0.9.10",
-      "pyapp": {
-        "version": "v0.9.10",
-        "type": "velopack",
-        "setup_url": "https://github.com/phungle2508/keobase-userscript-updates/releases/download/v0.9.10/KeobaseTools_Setup_v0.9.10.exe",
-        "setup_filename": "KeobaseTools_Setup_v0.9.10.exe",
-        "notes": "Bản phát hành v0.9.10"
-      },
-      "script": {
-        "version": "0.9.10",
-        "github_url": "https://github.com/phungle2508/keobase-userscript-updates/blob/main/keobase-bridge.user.js",
-        "install_url": "https://raw.githubusercontent.com/phungle2508/keobase-userscript-updates/main/keobase-bridge.user.js",
-        "raw_url": "https://raw.githubusercontent.com/phungle2508/keobase-userscript-updates/main/keobase-bridge.user.js",
-        "notes": "Bản phát hành v0.9.10"
-      },
-      "module": {
-        "version": "v0.9.10",
-        "notes": "DLL CAD đi kèm trong gói cài đặt (tự giải nén khi chạy ứng dụng). Bản phát hành v0.9.10"
-      },
-      "gaihi": {
-        "version": "v0.9.10",
-        "notes": "Gaihi OCR Pipeline & GUI (v0.9.10)"
       }
     }
   ]
